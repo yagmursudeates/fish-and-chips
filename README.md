@@ -2,10 +2,6 @@
 
 Fish and Chips is a small 2D collection game built with Unity and C#. Guide the character through an animated level, collect the required food items, and use refreshments to keep the health bar from running out.
 
-## Gameplay Preview
-
-![Fish and Chips gameplay showing the player, collectibles, and underwater level](Documentation/gameplay.png)
-
 ## Gameplay
 
 - Move through the level with **W**, **A**, **S**, and **D**.
